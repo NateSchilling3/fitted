@@ -17,6 +17,7 @@ struct ClosetView: View {
     @State private var showLibrary = false
     @State private var libraryPick: PhotosPickerItem?
     @State private var picked: PickedPhoto?
+    @State private var cameraShot: UIImage?
 
     var body: some View {
         NavigationStack {
@@ -50,8 +51,11 @@ struct ClosetView: View {
                 }
                 ToolbarItem(placement: .topBarTrailing) { addMenu }
             }
-            .fullScreenCover(isPresented: $showCamera) {
-                CameraPicker { picked = PickedPhoto(image: $0) }.ignoresSafeArea()
+            // Present the form only after the camera has fully closed; two presentations at once fail.
+            .fullScreenCover(isPresented: $showCamera, onDismiss: {
+                if let shot = cameraShot { picked = PickedPhoto(image: shot); cameraShot = nil }
+            }) {
+                CameraPicker { cameraShot = $0 }.ignoresSafeArea()
             }
             .photosPicker(isPresented: $showLibrary, selection: $libraryPick, matching: .images)
             .onChange(of: libraryPick) {
