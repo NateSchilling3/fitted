@@ -1,11 +1,11 @@
 import { Stack } from 'expo-router';
-import { SymbolView } from 'expo-symbols';
 import { useMemo, useState } from 'react';
-import { FlatList, StyleSheet, Text, View } from 'react-native';
+import { FlatList, StyleSheet, Text, TextInput, View } from 'react-native';
 
+import { Icon } from '@/components/icon';
 import { EmptyState, SampleBadge, Segmented, usd } from '@/components/ui';
-import { CLOTHING_COLORS, symbolTintOn, useColors } from '@/constants/colors';
-import { CATEGORY_SYMBOLS } from '@/constants/symbols';
+import { CLOTHING_COLORS, useColors } from '@/constants/colors';
+import { CATEGORY_EMOJI } from '@/constants/symbols';
 import { appCatalog } from '@/lib/app-catalog';
 import type { PriceTier } from '@/lib/models';
 import { search, type SearchResult } from '@/lib/search';
@@ -24,35 +24,41 @@ export default function Search() {
   );
 
   const empty = appCatalog.error ? (
-    <EmptyState symbol="exclamationmark.triangle" title="Couldn't load clothes" message={appCatalog.error} />
+    <EmptyState symbol="warning-outline" title="Couldn't load clothes" message={appCatalog.error} />
   ) : query.trim() === '' ? (
-    <EmptyState symbol="magnifyingglass" title="Find a piece" message="Try “black boots” or “denim jacket”." />
+    <EmptyState symbol="search" title="Find a piece" message="Try “black boots” or “denim jacket”." />
   ) : (
-    <EmptyState symbol="magnifyingglass" title={`No results for “${query.trim()}”`} message="Check the spelling or try another price range." />
+    <EmptyState symbol="search" title={`No results for “${query.trim()}”`} message="Check the spelling or try another price range." />
   );
 
   return (
     <>
-      <Stack.Screen
-        options={{
-          title: 'Search',
-          headerSearchBarOptions: {
-            placeholder: 'Clothes, colors, styles',
-            hideWhenScrolling: false,
-            autoCapitalize: 'none',
-            onChangeText: (e) => setQuery(e.nativeEvent.text),
-          },
-        }}
-      />
+      <Stack.Screen options={{ title: 'Search' }} />
       <FlatList
         data={results}
         keyExtractor={(r) => r.id}
-        contentInsetAdjustmentBehavior="automatic"
         keyboardDismissMode="on-drag"
+        keyboardShouldPersistTaps="handled"
         style={{ backgroundColor: c.background }}
         contentContainerStyle={{ paddingBottom: 32 }}
         ListHeaderComponent={
-          <View style={{ padding: 16 }}>
+          <View style={{ padding: 16, gap: 12 }}>
+            <View style={[styles.field, { backgroundColor: c.fill }]}>
+              <Icon name="search" size={18} color={c.secondaryLabel} />
+              <TextInput
+                value={query}
+                onChangeText={setQuery}
+                placeholder="Clothes, colors, styles"
+                placeholderTextColor={c.secondaryLabel as string}
+                autoCapitalize="none"
+                autoCorrect={false}
+                inputMode="search"
+                enterKeyHint="search"
+                clearButtonMode="while-editing"
+                accessibilityLabel="Search clothes"
+                style={[styles.input, { color: c.label }]}
+              />
+            </View>
             <Segmented options={FILTERS} value={tier} onChange={setTier} label={(t) => (t === 'all' ? 'All' : t[0].toUpperCase() + t.slice(1))} />
           </View>
         }
@@ -71,7 +77,7 @@ function ResultRow({ result, zip }: { result: SearchResult; zip: string }) {
   return (
     <View style={[styles.row, { backgroundColor: c.card }]} accessible accessibilityLabel={[product.name, offer.store, usd(offer.price), offer.shippingDays ? `ships in ${offer.shippingDays} days` : '', offer.inStockNearby ? 'in stock nearby' : '', 'sample'].filter(Boolean).join(', ')}>
       <View style={[styles.tile, { backgroundColor: tile, borderColor: c.separator }]}>
-        <SymbolView name={CATEGORY_SYMBOLS[product.category]} size={26} tintColor={symbolTintOn(product.colors[0])} style={styles.symbol} fallback={null} />
+        <Text style={{ fontSize: 30 }}>{CATEGORY_EMOJI[product.category]}</Text>
       </View>
       <View style={{ flex: 1, gap: 2 }}>
         <Text style={[styles.name, { color: c.label }]}>{product.name}</Text>
@@ -90,6 +96,7 @@ function ResultRow({ result, zip }: { result: SearchResult; zip: string }) {
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'flex-start', gap: 12, paddingHorizontal: 16, paddingVertical: 12 },
   tile: { width: 56, height: 56, borderRadius: 12, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth },
-  symbol: { width: 30, height: 30, shadowColor: '#000', shadowOpacity: 0.35, shadowRadius: 2, shadowOffset: { width: 0, height: 1 } },
+  field: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 10, paddingHorizontal: 10, minHeight: 40 },
+  input: { flex: 1, fontSize: 17, paddingVertical: 8, outlineWidth: 0 },
   name: { fontSize: 17, fontWeight: '600' },
 });

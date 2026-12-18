@@ -1,9 +1,8 @@
 import { Image } from 'expo-image';
-import { SymbolView } from 'expo-symbols';
-import { View } from 'react-native';
+import { Text, View } from 'react-native';
 
 import { useColors } from '@/constants/colors';
-import { CATEGORY_SYMBOLS } from '@/constants/symbols';
+import { CATEGORY_EMOJI } from '@/constants/symbols';
 import { CATEGORY_TITLES } from '@/lib/models';
 import type { OwnedItem } from '@/lib/store';
 
@@ -17,7 +16,7 @@ export function Thumbnail({ item, size }: { item: OwnedItem; size?: number }) {
       {item.imageUri ? (
         <Image source={{ uri: item.imageUri }} style={{ width: '100%', height: '100%' }} contentFit="cover" />
       ) : (
-        <SymbolView name={CATEGORY_SYMBOLS[item.category]} size={32} tintColor={c.secondaryLabel} fallback={null} />
+        <Text style={{ fontSize: 36 }}>{CATEGORY_EMOJI[item.category]}</Text>
       )}
     </View>
   );

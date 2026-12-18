@@ -1,6 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 
+import { notify } from '@/components/dialogs';
+
 import type { QuizAnswers } from '@/lib/preferences';
 import { clearInvalidSizes, defaultState, deserialize, serialize, type AppState, type OwnedItem, type Profile } from '@/lib/store';
 
@@ -31,7 +33,7 @@ export function StoreProvider({ children }: { children: (loaded: boolean) => Rea
   }, []);
 
   useEffect(() => {
-    if (state) AsyncStorage.setItem(KEY, serialize(state)).catch((e) => console.warn('Could not save', e));
+    if (state) AsyncStorage.setItem(KEY, serialize(state)).catch(() => notify("Couldn't save your changes. Your phone's browser storage may be full. Try deleting some closet photos."));
   }, [state]);
 
   const value: Store | null = state && {

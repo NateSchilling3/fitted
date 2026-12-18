@@ -6,7 +6,7 @@ import { GENDER_LABELS, GENDERS, TIERS } from '@/lib/models';
 import { sizesFor } from '@/lib/sizes';
 import { chartFor, type Profile } from '@/lib/store';
 import { useStore } from '@/state/store';
-import { capitalize, ChoiceList, DONE_ACCESSORY_ID, NumberRow, Row, Screen, Section, Segmented } from './ui';
+import { capitalize, ChoiceList, NumberRow, Row, Screen, Section, Segmented } from './ui';
 
 type SizeField = 'topSize' | 'bottomSize' | 'shoeSize';
 const SIZE_ROWS: { field: SizeField; label: string; key: 'tops' | 'bottoms' | 'shoes' }[] = [
@@ -57,7 +57,7 @@ export function SizePickerScreen() {
   const options = ['', ...sizesFor(chartFor(state.profile))[row.key]];
   return (
     <Screen>
-      <Stack.Screen options={{ title: row.label, headerLargeTitleEnabled: false }} />
+      <Stack.Screen options={{ title: row.label }} />
       <Section>
         <ChoiceList
           options={options}
@@ -100,9 +100,8 @@ export function ZipSection({ header, footer }: { header?: string; footer?: strin
           placeholder="ZIP code"
           placeholderTextColor={c.secondaryLabel as string}
           keyboardType="number-pad"
-          textContentType="postalCode"
+          inputMode="numeric"
           autoComplete="postal-code"
-          inputAccessoryViewID={DONE_ACCESSORY_ID}
           accessibilityLabel="ZIP code"
           style={{ fontSize: 17, color: c.label, paddingVertical: 11 }}
         />

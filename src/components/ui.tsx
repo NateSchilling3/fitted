@@ -1,31 +1,20 @@
-import { SymbolView, type SFSymbol } from 'expo-symbols';
 import { useState, type ReactNode } from 'react';
-import { InputAccessoryView, Keyboard, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View, type ScrollViewProps } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View, type ScrollViewProps } from 'react-native';
 
 import { CLOTHING_COLORS, useColors } from '@/constants/colors';
+import type { IconName } from '@/constants/symbols';
+import { Icon } from './icon';
 
-export const DONE_ACCESSORY_ID = 'keyboard-done';
-
-/** Grouped-background scroll screen; content slides under the large title. */
+/** Grouped-background scroll screen. */
 export function Screen({ children, ...rest }: ScrollViewProps & { children: ReactNode }) {
   const c = useColors();
   return (
     <ScrollView
-      contentInsetAdjustmentBehavior="automatic"
-      keyboardDismissMode="interactive"
+      keyboardDismissMode="on-drag"
       style={{ backgroundColor: c.background }}
       contentContainerStyle={{ paddingBottom: 32 }}
       {...rest}>
       {children}
-      {Platform.OS === 'ios' && (
-        <InputAccessoryView nativeID={DONE_ACCESSORY_ID}>
-          <View style={[styles.accessory, { backgroundColor: c.card, borderTopColor: c.separator }]}>
-            <Pressable onPress={Keyboard.dismiss} accessibilityRole="button" hitSlop={12}>
-              <Text style={[styles.body, { color: c.tint, fontWeight: '600' }]}>Done</Text>
-            </Pressable>
-          </View>
-        </InputAccessoryView>
-      )}
     </ScrollView>
   );
 }
@@ -55,7 +44,7 @@ export function Row({ label, value, onPress, last, accessory }: { label: string;
       <View style={styles.rowRight}>
         {value !== undefined ? <Text style={[styles.body, { color: c.secondaryLabel }]}>{value}</Text> : null}
         {accessory}
-        {onPress ? <SymbolView name="chevron.right" size={13} tintColor={c.secondaryLabel} fallback={<Text style={{ color: c.secondaryLabel }}>›</Text>} /> : null}
+        {onPress ? <Icon name="chevron-forward" size={16} color={c.secondaryLabel} /> : null}
       </View>
       {!last && <View style={[styles.separator, { backgroundColor: c.separator }]} />}
     </Pressable>
@@ -85,7 +74,7 @@ export function ChoiceList<T extends string>({ options, value, onChange, label }
           accessibilityState={{ checked: o === value }}
           style={({ pressed }) => [styles.row, pressed && { backgroundColor: c.fill }]}>
           <Text style={[styles.body, { color: c.label }]}>{label(o)}</Text>
-          {o === value && <SymbolView name="checkmark" size={17} tintColor={c.tint} weight="semibold" fallback={<Text style={{ color: c.tint }}>✓</Text>} />}
+          {o === value && <Icon name="checkmark" size={20} color={c.tint} />}
           {i < options.length - 1 && <View style={[styles.separator, { backgroundColor: c.separator }]} />}
         </Pressable>
       ))}
@@ -151,7 +140,7 @@ export function NumberRow({ label, value, onChange, last }: { label: string; val
           onChange(t.trim() === '' || Number.isNaN(n) ? null : n);
         }}
         keyboardType="decimal-pad"
-        inputAccessoryViewID={DONE_ACCESSORY_ID}
+        inputMode="decimal"
         placeholder="—"
         placeholderTextColor={c.secondaryLabel as string}
         accessibilityLabel={`${label} in inches`}
@@ -185,11 +174,11 @@ export function SampleBadge() {
   );
 }
 
-export function EmptyState({ symbol, title, message, action }: { symbol: SFSymbol; title: string; message: string; action?: ReactNode }) {
+export function EmptyState({ symbol, title, message, action }: { symbol: IconName; title: string; message: string; action?: ReactNode }) {
   const c = useColors();
   return (
     <View style={styles.empty}>
-      <SymbolView name={symbol} size={48} tintColor={c.secondaryLabel} fallback={null} />
+      <Icon name={symbol} size={48} color={c.secondaryLabel} />
       <Text style={[styles.emptyTitle, { color: c.label }]}>{title}</Text>
       <Text style={[styles.body, { color: c.secondaryLabel, textAlign: 'center' }]}>{message}</Text>
       {action}
@@ -225,5 +214,4 @@ const styles = StyleSheet.create({
   badgeText: { fontSize: 12, fontWeight: '600' },
   empty: { alignItems: 'center', gap: 10, padding: 32, marginTop: 40 },
   emptyTitle: { fontSize: 22, fontWeight: '700', textAlign: 'center' },
-  accessory: { flexDirection: 'row', justifyContent: 'flex-end', paddingHorizontal: 16, paddingVertical: 10, borderTopWidth: StyleSheet.hairlineWidth },
 });

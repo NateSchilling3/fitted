@@ -1,8 +1,7 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { CLOTHING_COLORS, symbolTintOn, useColors } from '@/constants/colors';
-import { CATEGORY_SYMBOLS } from '@/constants/symbols';
+import { CLOTHING_COLORS, useColors } from '@/constants/colors';
+import { CATEGORY_EMOJI } from '@/constants/symbols';
 import { bestPrice, type Product } from '@/lib/models';
 import { capitalize, SampleBadge, usd } from './ui';
 
@@ -13,7 +12,7 @@ export function ProductCard({ product }: { product: Product }) {
     <View style={[styles.card, { backgroundColor: c.card }]} accessible accessibilityLabel={`${product.name}, ${usd(bestPrice(product))}, ${product.styles.join(', ')}, sample item`}>
       <View style={[styles.art, { backgroundColor: first ?? '#8e8e93' }]}>
         {second && <View style={[styles.stripe, { backgroundColor: second }]} />}
-        <SymbolView name={CATEGORY_SYMBOLS[product.category]} size={110} tintColor={symbolTintOn(product.colors[0])} style={styles.symbol} fallback={null} />
+        <Text style={styles.emoji}>{CATEGORY_EMOJI[product.category]}</Text>
         <View style={styles.badge}>
           <SampleBadge />
         </View>
@@ -31,7 +30,7 @@ const styles = StyleSheet.create({
   card: { flex: 1, borderRadius: 24, borderCurve: 'continuous', overflow: 'hidden', shadowColor: '#000', shadowOpacity: 0.15, shadowRadius: 16, shadowOffset: { width: 0, height: 8 } },
   art: { flex: 1, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   stripe: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '30%' },
-  symbol: { width: 130, height: 130, shadowColor: '#000', shadowOpacity: 0.25, shadowRadius: 8 },
+  emoji: { fontSize: 120, textShadowColor: '#00000040', textShadowRadius: 12 },
   badge: { position: 'absolute', top: 14, left: 14 },
   info: { padding: 18, gap: 4 },
   name: { fontSize: 24, fontWeight: '700' },

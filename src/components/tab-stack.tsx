@@ -1,15 +1,17 @@
 import { Stack } from 'expo-router';
 
-/** Each tab gets its own navigation stack with an iOS large title. */
-export function TabStack({ transparent = true }: { transparent?: boolean }) {
+import { useColors } from '@/constants/colors';
+
+/** Each tab gets its own navigation stack (title bar + back button). */
+export function TabStack() {
+  const c = useColors();
   return (
     <Stack
       screenOptions={{
-        headerLargeTitleEnabled: true,
-        headerTransparent: transparent,
-        headerBlurEffect: transparent ? 'systemMaterial' : undefined,
-        headerLargeTitleShadowVisible: false,
         headerShadowVisible: false,
+        headerTitleAlign: 'center',
+        headerStyle: { backgroundColor: c.background as string },
+        headerTitleStyle: { fontWeight: '700', fontSize: 20 },
         headerBackButtonDisplayMode: 'minimal',
       }}
     />

@@ -1,12 +1,13 @@
-import { Directory, File, Paths } from 'expo-file-system';
 import { Image } from 'expo-image';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Pressable, Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 
+import { notify } from '@/components/dialogs';
 import { ChoiceList, Chips, Screen, Section } from '@/components/ui';
 import { useColors } from '@/constants/colors';
 import { CATEGORIES, CATEGORY_TITLES, COLOR_VOCABULARY, STYLE_VOCABULARY, type Category } from '@/lib/models';
+import { squarePhoto } from '@/lib/photo';
 import { useStore } from '@/state/store';
 
 const newId = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
@@ -24,16 +25,12 @@ export default function AddItem() {
     setSaving(true);
     const id = newId();
     try {
-      // The picker's file is temporary; keep a copy in the app's documents folder.
-      const dir = new Directory(Paths.document, 'closet');
-      if (!dir.exists) dir.create();
-      const dest = new File(dir, `${id}.jpg`);
-      await new File(uri).copy(dest);
-      addItem({ id, category, colors, styles, imageUri: dest.uri, createdAt: Date.now() });
+      const photo = await squarePhoto(uri);
+      addItem({ id, category, colors, styles, imageUri: photo, createdAt: Date.now() });
       router.back();
     } catch (e) {
       setSaving(false);
-      Alert.alert("Couldn't save the photo", e instanceof Error ? e.message : 'Please try again.');
+      notify(`Couldn't save the photo. ${e instanceof Error ? e.message : 'Please try again.'}`);
     }
   };
 
@@ -49,6 +46,7 @@ export default function AddItem() {
         options={{
           headerShown: true,
           title: 'Add Clothes',
+          headerTitleAlign: 'center',
           headerLeft: () => headerButton('Cancel', () => router.back()),
           headerRight: () => headerButton('Save', save, colors.length === 0 || saving, true),
         }}

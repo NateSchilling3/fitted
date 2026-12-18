@@ -1,5 +1,3 @@
-import { Stack } from 'expo-router';
+import { TabStack } from '@/components/tab-stack';
 
-export default function OnboardingLayout() {
-  return <Stack screenOptions={{ headerLargeTitleEnabled: true, headerTransparent: true, headerBlurEffect: 'systemMaterial', headerBackButtonDisplayMode: 'minimal' }} />;
-}
+export default TabStack;

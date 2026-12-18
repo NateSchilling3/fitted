@@ -1,12 +1,13 @@
 import * as Haptics from 'expo-haptics';
 import { Stack } from 'expo-router';
-import { SymbolView, type SFSymbol } from 'expo-symbols';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, PanResponder, Pressable, StyleSheet, View } from 'react-native';
 
+import { Icon } from '@/components/icon';
 import { ProductCard } from '@/components/product-card';
 import { EmptyState, PrimaryButton, Segmented } from '@/components/ui';
 import { useColors } from '@/constants/colors';
+import type { IconName } from '@/constants/symbols';
 import { appCatalog } from '@/lib/app-catalog';
 import type { PriceTier, Product } from '@/lib/models';
 import { ranked, record } from '@/lib/preferences';
@@ -36,17 +37,17 @@ export default function Discover() {
 
   return (
     <View style={{ flex: 1, backgroundColor: c.background }}>
-      <Stack.Screen options={{ title: 'Discover', headerLargeTitleEnabled: false, headerStyle: { backgroundColor: c.background as string } }} />
+      <Stack.Screen options={{ title: 'Discover' }} />
       <View style={{ paddingHorizontal: 16, paddingTop: 8 }}>
         <Segmented options={FILTERS} value={tier} onChange={setTier} label={(t) => (t === 'all' ? 'All' : t[0].toUpperCase() + t.slice(1))} />
       </View>
       {appCatalog.error ? (
-        <EmptyState symbol="exclamationmark.triangle" title="Couldn't load clothes" message={appCatalog.error} />
+        <EmptyState symbol="warning-outline" title="Couldn't load clothes" message={appCatalog.error} />
       ) : top ? (
         <Deck key={top.id} product={top} onSwipe={(liked) => swipe(top, liked)} />
       ) : (
         <EmptyState
-          symbol="checkmark.circle"
+          symbol="checkmark-circle-outline"
           title="You've seen everything"
           message="Try another price range, or start over."
           action={<PrimaryButton title="Start over" onPress={() => updateProfile((p) => ({ ...p, seenIds: [] }))} />}
@@ -90,25 +91,25 @@ function Deck({ product, onSwipe }: { product: Product; onSwipe: (liked: boolean
         style={[styles.cardWrap, { transform: [{ translateX: pan.x }, { translateY: Animated.multiply(pan.y, 0.2) }, { rotate }] }]}>
         <ProductCard product={product} />
         <Animated.View pointerEvents="none" style={[styles.stamp, styles.stampLike, { opacity: likeOpacity }]}>
-          <SymbolView name="heart.fill" size={44} tintColor="#30d158" fallback={null} />
+          <Icon name="heart" size={44} color="#30d158" />
         </Animated.View>
         <Animated.View pointerEvents="none" style={[styles.stamp, styles.stampPass, { opacity: passOpacity }]}>
-          <SymbolView name="xmark" size={44} tintColor="#ff453a" fallback={null} />
+          <Icon name="close" size={44} color="#ff453a" />
         </Animated.View>
       </Animated.View>
       <View style={styles.buttons}>
-        <RoundButton symbol="xmark" label="Pass" color="#ff3b30" onPress={() => fly(false)} />
-        <RoundButton symbol="heart.fill" label="Like" color="#34c759" onPress={() => fly(true)} />
+        <RoundButton symbol="close" label="Pass" color="#ff3b30" onPress={() => fly(false)} />
+        <RoundButton symbol="heart" label="Like" color="#34c759" onPress={() => fly(true)} />
       </View>
     </View>
   );
 }
 
-function RoundButton({ symbol, label, color, onPress }: { symbol: SFSymbol; label: string; color: string; onPress: () => void }) {
+function RoundButton({ symbol, label, color, onPress }: { symbol: IconName; label: string; color: string; onPress: () => void }) {
   const c = useColors();
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={label} style={({ pressed }) => [styles.round, { backgroundColor: c.card, transform: [{ scale: pressed ? 0.92 : 1 }] }]}>
-      <SymbolView name={symbol} size={28} tintColor={color} weight="bold" fallback={null} />
+      <Icon name={symbol} size={32} color={color} />
     </Pressable>
   );
 }
