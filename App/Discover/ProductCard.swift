@@ -14,6 +14,7 @@ struct ProductCard: View {
                     .font(.system(size: 96))
                     .foregroundStyle(.white.shadow(.drop(radius: 6)))
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .accessibilityHidden(true)
                 SampleBadge().padding(12)
             }
             VStack(alignment: .leading, spacing: 6) {

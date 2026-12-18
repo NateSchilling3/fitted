@@ -18,6 +18,7 @@ struct ClosetView: View {
     @State private var libraryPick: PhotosPickerItem?
     @State private var picked: PickedPhoto?
     @State private var cameraShot: UIImage?
+    @State private var pendingDelete: OwnedItem?
 
     var body: some View {
         NavigationStack {
@@ -36,7 +37,7 @@ struct ClosetView: View {
                             ForEach(items) { item in
                                 ItemThumbnail(item: item)
                                     .contextMenu {
-                                        Button("Delete", systemImage: "trash", role: .destructive) { context.delete(item) }
+                                        Button("Delete", systemImage: "trash", role: .destructive) { pendingDelete = item }
                                     }
                             }
                         }
@@ -45,6 +46,14 @@ struct ClosetView: View {
                 }
             }
             .navigationTitle("Closet")
+            .confirmationDialog("Delete this item and its photo?", isPresented: Binding(
+                get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } }
+            ), titleVisibility: .visible) {
+                Button("Delete", role: .destructive) {
+                    if let item = pendingDelete { context.delete(item) }
+                    pendingDelete = nil
+                }
+            }
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     NavigationLink("Outfits") { OutfitsView(profile: profile, items: items) }

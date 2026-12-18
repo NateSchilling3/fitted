@@ -3,7 +3,6 @@ import FittedCore
 
 struct OnboardingView: View {
     @Bindable var profile: Profile
-    @State private var step = 0
     @State private var styles: [FittedCore.Category: Set<String>] = [:]
     @State private var liked: Set<String> = []
     @State private var disliked: Set<String> = []
@@ -15,41 +14,47 @@ struct OnboardingView: View {
     private var measurementsStep: Int { colorsStep + 2 }
     private var lastStep: Int { colorsStep + 3 }
 
+    // Each page is pushed onto the stack so the system Back button and edge-swipe work.
+    @State private var path: [Int] = []
+
     var body: some View {
-        NavigationStack {
-            Form { page }
-                .navigationTitle(title)
-                .navigationBarTitleDisplayMode(.large)
-                .toolbar {
-                    if step > 0 {
-                        ToolbarItem(placement: .topBarLeading) { Button("Back") { step -= 1 } }
-                    }
-                    if step == measurementsStep {
-                        ToolbarItem(placement: .topBarTrailing) { Button("Skip") { step += 1 } }
-                    }
-                }
-                .safeAreaInset(edge: .top) {
-                    ProgressView(value: Double(step + 1), total: Double(lastStep + 1))
-                        .padding(.horizontal)
-                }
-                .safeAreaInset(edge: .bottom) {
-                    Button(step == lastStep ? "Finish" : "Next", action: next)
-                        .buttonStyle(.borderedProminent)
-                        .controlSize(.large)
-                        .frame(maxWidth: .infinity)
-                        .padding()
-                        .background(.bar)
-                }
-                .onChange(of: liked) { disliked.subtract(liked) }
-                .onChange(of: disliked) { liked.subtract(disliked) }
-                .onChange(of: profile.zip) {
-                    let digits = String(profile.zip.filter(\.isNumber).prefix(5))
-                    if digits != profile.zip { profile.zip = digits }
-                }
+        NavigationStack(path: $path) {
+            screen(0)
+                .navigationDestination(for: Int.self) { screen($0) }
+        }
+        .onChange(of: liked) { disliked.subtract(liked) }
+        .onChange(of: disliked) { liked.subtract(disliked) }
+        .onChange(of: profile.zip) {
+            let digits = String(profile.zip.filter(\.isNumber).prefix(5))
+            if digits != profile.zip { profile.zip = digits }
         }
     }
 
-    private var title: String {
+    private func screen(_ step: Int) -> some View {
+        Form { page(step) }
+            .navigationTitle(title(step))
+            .toolbar {
+                if step == measurementsStep {
+                    ToolbarItem(placement: .topBarTrailing) { Button("Skip") { path.append(step + 1) } }
+                }
+            }
+            .safeAreaInset(edge: .top) {
+                ProgressView(value: Double(step + 1), total: Double(lastStep + 1))
+                    .padding(.horizontal)
+                    .accessibilityLabel("Step \(step + 1) of \(lastStep + 1)")
+            }
+            .safeAreaInset(edge: .bottom) {
+                Button { next(from: step) } label: {
+                    Text(step == lastStep ? "Finish" : "Next").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .padding()
+                .background(.bar)
+            }
+    }
+
+    private func title(_ step: Int) -> String {
         switch step {
         case 0: "Welcome"
         case 1...categories.count: categories[step - 1].title
@@ -60,7 +65,7 @@ struct OnboardingView: View {
         }
     }
 
-    @ViewBuilder private var page: some View {
+    @ViewBuilder private func page(_ step: Int) -> some View {
         switch step {
         case 0:
             Section {
@@ -117,8 +122,8 @@ struct OnboardingView: View {
         }
     }
 
-    private func next() {
-        guard step == lastStep else { step += 1; return }
+    private func next(from step: Int) {
+        guard step == lastStep else { path.append(step + 1); return }
         profile.weights = TagWeights.fromQuiz(QuizAnswers(
             likedStyles: styles.mapValues(Array.init),
             likedColors: Array(liked),

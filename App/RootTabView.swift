@@ -6,7 +6,7 @@ struct RootTabView: View {
     var body: some View {
         TabView {
             DiscoverView(profile: profile)
-                .tabItem { Label("Discover", systemImage: "sparkles") }
+                .tabItem { Label("Discover", systemImage: "rectangle.stack") }
             ClosetView(profile: profile)
                 .tabItem { Label("Closet", systemImage: "hanger") }
             SearchView(profile: profile)

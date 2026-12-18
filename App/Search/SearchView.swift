@@ -16,7 +16,10 @@ struct SearchView: View {
                 }
             }
             .overlay {
-                if query.trimmingCharacters(in: .whitespaces).isEmpty {
+                if case .failure(let error) = AppCatalog.result {
+                    ContentUnavailableView("Couldn't load clothes", systemImage: "exclamationmark.triangle",
+                                           description: Text(error.localizedDescription))
+                } else if query.trimmingCharacters(in: .whitespaces).isEmpty {
                     ContentUnavailableView("Find a piece", systemImage: "magnifyingglass",
                                            description: Text("Try “black boots” or “denim jacket”."))
                 } else if results.isEmpty {

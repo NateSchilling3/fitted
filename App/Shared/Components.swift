@@ -50,9 +50,12 @@ struct ChipGrid: View {
     let options: [String]
     @Binding var selected: Set<String>
     var showsSwatch = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 8)], spacing: 8) {
+        // Wider chips at accessibility text sizes so labels don't truncate.
+        let minimum: CGFloat = typeSize.isAccessibilitySize ? 220 : 96
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 8)], spacing: 8) {
             ForEach(options, id: \.self) { option in
                 let on = selected.contains(option)
                 Button {

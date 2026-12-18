@@ -3,3 +3,4 @@
 *.xcodeproj/
 DerivedData/
 .superpowers/
+.unslop-anything/wiring.json

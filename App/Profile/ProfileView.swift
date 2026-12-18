@@ -4,6 +4,7 @@ import FittedCore
 struct ProfileView: View {
     @Bindable var profile: Profile
     @State private var confirmReset = false
+    @State private var confirmRetake = false
 
     var body: some View {
         NavigationStack {
@@ -24,7 +25,7 @@ struct ProfileView: View {
                     }
                 }
                 Section {
-                    Button("Retake style quiz") { profile.onboarded = false }
+                    Button("Retake style quiz") { confirmRetake = true }
                     Button("Reset swipe history", role: .destructive) { confirmReset = true }
                 } footer: {
                     Text("Your info stays on this iPhone.")
@@ -34,6 +35,11 @@ struct ProfileView: View {
             .onChange(of: profile.zip) {
                 let digits = String(profile.zip.filter(\.isNumber).prefix(5))
                 if digits != profile.zip { profile.zip = digits }
+            }
+            .confirmationDialog("Retake the style quiz?", isPresented: $confirmRetake, titleVisibility: .visible) {
+                Button("Retake quiz") { profile.onboarded = false }
+            } message: {
+                Text("Your answers will replace what Discover has learned from your swipes.")
             }
             .confirmationDialog("Show every item in Discover again?", isPresented: $confirmReset, titleVisibility: .visible) {
                 Button("Reset", role: .destructive) { profile.seenIDs = [] }
