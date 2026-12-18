@@ -31,15 +31,21 @@ An iPhone app that learns a person's style, builds outfits from clothes they alr
 - Don't feel like a website in a phone: native iOS look and gestures.
 
 ## Constraints
-- Building, running on device, and App Store submission require a Mac with Xcode and an Apple Developer account ($99/yr). Code is written in this cloud session; owner builds on their Mac.
-- iOS 17+ (subject lifting, SwiftData).
+- Owner has an iPhone 16 and no Mac. Testing is via Expo Go (free). App Store release later needs the $99 Apple Developer Program and a cloud build.
 
 ## Approaches considered
 1. **Native Swift/SwiftUI** (picked): best camera, background removal, iCloud and StoreKit support; native feel. iPhone only.
 2. React Native / Expo: one codebase for iPhone + Android later, but camera/subject lifting need native modules; weaker native feel.
 3. Web app in a wrapper: fastest to prototype, but Apple rejects thin wrappers and camera features are poor.
 
-Owner approved the native SwiftUI design.
+Owner approved the native SwiftUI design, then (no Mac, wants to test free on an iPhone 16) switched to **Expo / React Native running in the free Expo Go app** (approach 2). The SwiftUI build stays in git history on branch `fitted-milestone-1`.
+
+## Amendment 2026-12-18: Expo Go
+- Expo SDK 58 (what the App Store's Expo Go runs), TypeScript, expo-router, bottom tabs.
+- Only libraries bundled in Expo Go (no custom native code).
+- Storage: AsyncStorage on the phone; closet photos copied into the app's documents folder.
+- **Background removal dropped for now** (Expo Go has no on-device subject lifting); photos get a square crop instead. Revisit with a custom build later.
+- Getting it onto the phone: publish with EAS Update to the owner's free Expo account; open in Expo Go.
 
 ## Decided
 - SwiftUI, SwiftData (+ iCloud sync), four tabs: Discover, Closet, Search, Profile; quiz on first launch.
