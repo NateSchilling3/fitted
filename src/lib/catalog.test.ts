@@ -1,3 +1,4 @@
+/// <reference types="node" />
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CATEGORIES, FITS, TIERS, tierOf, genderAllows, tags, STYLE_VOCABULARY, COLOR_VOCABULARY, bestPrice, tierOfProduct } from './models';
