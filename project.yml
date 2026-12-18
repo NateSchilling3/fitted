@@ -1,0 +1,30 @@
+name: Fitted
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  FittedCore:
+    path: Core
+targets:
+  Fitted:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies:
+      - package: FittedCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.fitted
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        DEVELOPMENT_TEAM: ""
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Fitted
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSCameraUsageDescription: "Take photos of clothes you own."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Pick photos of clothes you own."
