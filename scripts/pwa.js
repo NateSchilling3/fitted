@@ -16,3 +16,7 @@ if (!html.includes('rel="manifest"')) html = html.replace('</head>', tags + '\n<
 html = html.replace(/<meta name="viewport" content="([^"]*)"/, (m, c) => (c.includes('viewport-fit') ? m : `<meta name="viewport" content="${c}, viewport-fit=cover"`));
 fs.writeFileSync(file, html);
 console.log('PWA tags added to', file);
+// GitHub Pages serves 404.html for unknown paths; a copy of the app lets reloads on /fitted/closet etc. work.
+fs.copyFileSync(file, process.argv[2] + '/404.html');
+// Tell GitHub Pages not to run Jekyll, which would hide the _expo folder.
+fs.writeFileSync(process.argv[2] + '/.nojekyll', '');
