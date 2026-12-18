@@ -6,11 +6,13 @@ Working name "Fitted"; rename any time.
 An iPhone app that learns a person's style, builds outfits from clothes they already own, and finds pieces to buy at the best price. First milestone: a working build the owner can test on their own phone and show friends and family. No money involved yet.
 
 ## Goals (milestone 1)
-- **Onboarding quiz**: style questions for each clothing category (tops, bottoms, outerwear, shoes, accessories), then measurements (skippable), sizes, location, price range (cheap / medium / expensive).
+- **Onboarding quiz**: starts with a gender question (Men / Women / Non-binary / Prefer not to say). Men sees men's + unisex clothes and men's sizes; Women sees women's + unisex and women's sizes; Non-binary and Prefer not to say see everything and both size charts. Then style questions for each clothing category (tops, bottoms, outerwear, shoes, accessories), then measurements (skippable), sizes, location, price range (cheap / medium / expensive).
 - **Discover tab**: swipe left/right on clothing cards. Each swipe adjusts tag weights (style, color, category, material). Quiz answers set starting weights. Price-range filter at top.
 - **Closet tab**: photograph owned pieces; iOS subject lifting removes the background; user confirms tags (category, color, style). Generates outfits (top + bottom + shoes, optional layer) by matching style tags and compatible colors. Each outfit gets one "complete the look" suggestion from the catalog.
 - **Search tab**: search the catalog; results sorted by price, each showing store, price, shipping estimate, and "nearby" badge when known.
-- **Profile tab**: edit everything from onboarding.
+- **Profile tab**: edit everything from onboarding, including gender.
+- Tab bar at the bottom of the screen (standard iPhone tab bar).
+- US only for now: US sizes, dollars, ZIP code.
 - Data on-device, synced via iCloud. No accounts, no personal data on any server.
 
 ## Non-goals (milestone 1)
