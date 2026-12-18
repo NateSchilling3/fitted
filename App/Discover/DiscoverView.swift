@@ -19,6 +19,7 @@ struct DiscoverView: View {
             }
             .navigationTitle("Discover")
             .sensoryFeedback(.selection, trigger: profile.seenIDs.count)
+            .onChange(of: profile.tier) { tier = profile.tier }
             .background(Color(.systemGroupedBackground))
         }
     }

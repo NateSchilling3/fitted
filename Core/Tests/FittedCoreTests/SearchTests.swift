@@ -35,6 +35,11 @@ final class SearchTests: XCTestCase {
         XCTAssertEqual(r.map(\.offer.store), ["B"])
     }
 
+    func testPluralTokensMatchSingularNames() {
+        XCTAssertEqual(Set(CatalogSearch.search("black boot", in: [boots, tee], tier: nil, gender: .unspecified).map(\.product.id)), ["boots"])
+        XCTAssertEqual(Set(CatalogSearch.search("black tees", in: [boots, tee], tier: nil, gender: .unspecified).map(\.product.id)), ["tee"])
+    }
+
     func testSearchFiltersGender() {
         XCTAssertEqual(CatalogSearch.search("black", in: [boots, tee], tier: nil, gender: .women).map(\.product.id), ["tee"])
         XCTAssertEqual(Set(CatalogSearch.search("black", in: [boots, tee], tier: nil, gender: .men).map(\.product.id)), ["boots"])

@@ -32,6 +32,8 @@ struct OnboardingView: View {
 
     private func screen(_ step: Int) -> some View {
         Form { page(step) }
+            .scrollDismissesKeyboard(.interactively)
+            .keyboardDoneButton()
             .navigationTitle(title(step))
             .toolbar {
                 if step == measurementsStep {

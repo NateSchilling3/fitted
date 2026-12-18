@@ -15,7 +15,11 @@ public enum CatalogSearch {
         let matches: [Product] = products.filter { p in
             guard gender.allows(p.fit) else { return false }
             let fields: [String] = ([p.name, p.category.rawValue] + p.colors + p.styles).map { $0.lowercased() }
-            return tokens.allSatisfy { t in fields.contains { $0.contains(t) } }
+            return tokens.allSatisfy { t in
+                // "tees" should find "Tee": also try the token without a trailing "s".
+                let singular = t.count > 3 && t.hasSuffix("s") ? String(t.dropLast()) : t
+                return fields.contains { $0.contains(t) || $0.contains(singular) }
+            }
         }
         var results: [SearchResult] = []
         for p in matches {

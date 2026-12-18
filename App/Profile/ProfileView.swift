@@ -31,6 +31,8 @@ struct ProfileView: View {
                     Text("Your info stays on this iPhone.")
                 }
             }
+            .scrollDismissesKeyboard(.interactively)
+            .keyboardDoneButton()
             .navigationTitle("Profile")
             .onChange(of: profile.zip) {
                 let digits = String(profile.zip.filter(\.isNumber).prefix(5))

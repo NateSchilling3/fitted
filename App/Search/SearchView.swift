@@ -40,9 +40,11 @@ struct ResultRow: View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: result.product.category.symbol)
                 .font(.title2)
-                .foregroundStyle(.white)
+                .foregroundStyle(.white.shadow(.drop(radius: 2)))
                 .frame(width: 52, height: 52)
                 .background(Color(clothing: result.product.colors.first ?? ""), in: RoundedRectangle(cornerRadius: 12))
+                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color(.separator)))
+                .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 4) {
                 Text(result.product.name).font(.headline)
                 Text(result.offer.store).font(.subheadline).foregroundStyle(.secondary)

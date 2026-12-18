@@ -33,6 +33,10 @@ final class CatalogTests: XCTestCase {
         XCTAssertThrowsError(try BundledCatalog(url: url.appendingPathExtension("missing")).allProducts())
     }
 
+    func testMissingBundledResourceThrows() {
+        XCTAssertThrowsError(try BundledCatalog.bundled("no-such-catalog").allProducts())
+    }
+
     func testGenderAllows() {
         XCTAssertTrue(Gender.men.allows(.men))
         XCTAssertTrue(Gender.men.allows(.unisex))

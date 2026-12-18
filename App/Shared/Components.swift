@@ -83,6 +83,20 @@ struct ChipGrid: View {
     }
 }
 
+extension View {
+    /// Number pads have no Return key; this adds a Done button above the keyboard.
+    func keyboardDoneButton() -> some View {
+        toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("Done") {
+                    UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+                }
+            }
+        }
+    }
+}
+
 struct TierPicker: View {
     @Binding var tier: PriceTier?
 
@@ -114,24 +128,31 @@ enum SizeCharts {
 
 struct SizesSection: View {
     @Bindable var profile: Profile
-    @State private var chart: Gender = .women
 
     private var choosesChart: Bool { profile.gender == .nonbinary || profile.gender == .unspecified }
+    private var chart: Gender { choosesChart ? profile.sizeChart : profile.gender }
 
     var body: some View {
         Section("Sizes (US)") {
             if choosesChart {
-                Picker("Size chart", selection: $chart) {
+                Picker("Size chart", selection: $profile.sizeChart) {
                     Text("Women's").tag(Gender.women)
                     Text("Men's").tag(Gender.men)
                 }
                 .pickerStyle(.segmented)
             }
-            let g = choosesChart ? chart : profile.gender
-            sizePicker("Tops", $profile.topSize, SizeCharts.tops(g))
-            sizePicker("Bottoms", $profile.bottomSize, SizeCharts.bottoms(g))
-            sizePicker("Shoes", $profile.shoeSize, SizeCharts.shoes(g))
+            sizePicker("Tops", $profile.topSize, SizeCharts.tops(chart))
+            sizePicker("Bottoms", $profile.bottomSize, SizeCharts.bottoms(chart))
+            sizePicker("Shoes", $profile.shoeSize, SizeCharts.shoes(chart))
         }
+        .onChange(of: chart) { clearSizesNotIn(chart) }
+    }
+
+    /// A size from the other chart (e.g. "32x30" after switching to Women's) would show as blank; clear it instead.
+    private func clearSizesNotIn(_ g: Gender) {
+        if !SizeCharts.tops(g).contains(profile.topSize) { profile.topSize = "" }
+        if !SizeCharts.bottoms(g).contains(profile.bottomSize) { profile.bottomSize = "" }
+        if !SizeCharts.shoes(g).contains(profile.shoeSize) { profile.shoeSize = "" }
     }
 
     private func sizePicker(_ title: String, _ value: Binding<String>, _ options: [String]) -> some View {

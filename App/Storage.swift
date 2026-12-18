@@ -16,6 +16,8 @@ final class Profile {
     var inseamIn: Double?
     var zip = ""
     var tierRaw = PriceTier.medium.rawValue
+    /// Which size chart a non-binary / prefer-not-to-say user picked (men or women).
+    var sizeChartRaw = Gender.women.rawValue
     var weightsJSON = Data()
     var seenIDs: [String] = []
 
@@ -24,6 +26,11 @@ final class Profile {
     var gender: Gender {
         get { Gender(rawValue: genderRaw) ?? .unspecified }
         set { genderRaw = newValue.rawValue }
+    }
+
+    var sizeChart: Gender {
+        get { Gender(rawValue: sizeChartRaw) ?? .women }
+        set { sizeChartRaw = newValue.rawValue }
     }
 
     var tier: PriceTier {
