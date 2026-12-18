@@ -7,7 +7,7 @@ struct ProductCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             ZStack(alignment: .topLeading) {
-                LinearGradient(colors: product.colors.map { Color(clothing: $0) } + [Color(clothing: product.colors.first ?? "")].prefix(1),
+                LinearGradient(colors: product.colors.isEmpty ? [.gray] : product.colors.map { Color(clothing: $0) },
                                startPoint: .topLeading, endPoint: .bottomTrailing)
                     .overlay(Color.black.opacity(0.06))
                 Image(systemName: product.category.symbol)
