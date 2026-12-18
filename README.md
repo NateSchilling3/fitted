@@ -1,31 +1,56 @@
-# Fitted
+# Welcome to your Expo app 👋
 
-An iPhone app that learns your style: a style quiz, a swipe deck, a closet that makes outfits from clothes you own, and price search. Milestone 1 runs on a **sample catalog** (made-up stores and products, labeled "Sample").
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Run it on your iPhone (needs a Mac)
+## Get started
 
-1. Install **Xcode 15 or newer** from the Mac App Store.
-2. Install XcodeGen: `brew install xcodegen` (get Homebrew at brew.sh if needed).
-3. In this folder: `xcodegen` and then `open Fitted.xcodeproj`.
-4. In Xcode, click the **Fitted** target → **Signing & Capabilities** → choose your **Team** (a free Apple ID works for testing on your own phone). If it says the bundle ID is taken, change `com.example.fitted` to something unique like `com.yourname.fitted`.
-5. Plug in your iPhone, pick it at the top of Xcode, press **Run** (▶). On the phone, trust the developer under Settings → General → VPN & Device Management.
+1. Install dependencies
 
-The Simulator works too, but background removal on clothing photos only works on a real iPhone.
+   ```bash
+   npm install
+   ```
 
-## iCloud sync (later)
+2. Start the app
 
-Data is saved on the phone. To sync across devices you need a paid Apple Developer account ($99/yr): add the **iCloud** capability with **CloudKit** in Signing & Capabilities. The data models are already set up for it.
+   ```bash
+   npx expo start
+   ```
 
-## Tests
+In the output, you'll find options to open the app in a
 
-The app's logic (preferences, search, outfits, catalog) lives in `Core/` and is tested with:
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
+You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+
+## Get a fresh project
+
+When you're ready, run:
+
+```bash
+npm run reset-project
 ```
-cd Core && swift test
-```
 
-## Layout
+This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
 
-- `Core/` — pure Swift logic + `sample-catalog.json`, unit tested.
-- `App/` — SwiftUI screens: Onboarding, Discover, Closet, Search, Profile.
-- `docs/superpowers/` — design and plan.
+### Other setup steps
+
+- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
+- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
+- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+
+## Learn more
+
+To learn more about developing your project with Expo, look at the following resources:
+
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+
+## Join the community
+
+Join our community of developers creating universal apps.
+
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.

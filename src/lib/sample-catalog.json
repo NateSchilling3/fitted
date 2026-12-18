@@ -1,0 +1,2155 @@
+[
+ {
+  "id": "top-men-1",
+  "name": "Denim Oxford Shirt",
+  "category": "top",
+  "fit": "men",
+  "colors": [
+   "denim"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 80.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 83.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 76.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-men-2",
+  "name": "Denim Crewneck Sweater",
+  "category": "top",
+  "fit": "men",
+  "colors": [
+   "denim",
+   "black"
+  ],
+  "styles": [
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 144.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 144.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 144.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-men-3",
+  "name": "Green Polo",
+  "category": "top",
+  "fit": "men",
+  "colors": [
+   "green"
+  ],
+  "styles": [
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 27.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-men-4",
+  "name": "Yellow Graphic Tee",
+  "category": "top",
+  "fit": "men",
+  "colors": [
+   "yellow",
+   "white"
+  ],
+  "styles": [
+   "minimal",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 53.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 58.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 55.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-men-5",
+  "name": "Purple Oxford Shirt",
+  "category": "top",
+  "fit": "men",
+  "colors": [
+   "purple",
+   "navy"
+  ],
+  "styles": [
+   "edgy",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 167.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-women-1",
+  "name": "White Blouse",
+  "category": "top",
+  "fit": "women",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "edgy",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 27.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 25.99,
+    "shippingDays": null,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 34.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-women-2",
+  "name": "Orange Tee",
+  "category": "top",
+  "fit": "women",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "edgy",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 99.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-women-3",
+  "name": "Pink Hoodie",
+  "category": "top",
+  "fit": "women",
+  "colors": [
+   "pink"
+  ],
+  "styles": [
+   "casual",
+   "streetwear"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 304.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 304.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-women-4",
+  "name": "Gray Tank Top",
+  "category": "top",
+  "fit": "women",
+  "colors": [
+   "gray"
+  ],
+  "styles": [
+   "preppy",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 37.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 37.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 34.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-women-5",
+  "name": "Gray Blouse",
+  "category": "top",
+  "fit": "women",
+  "colors": [
+   "gray"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 84.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-unisex-1",
+  "name": "Gray Crewneck Sweater",
+  "category": "top",
+  "fit": "unisex",
+  "colors": [
+   "gray",
+   "beige"
+  ],
+  "styles": [
+   "classic",
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 245.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 245.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-unisex-2",
+  "name": "Blue Polo",
+  "category": "top",
+  "fit": "unisex",
+  "colors": [
+   "blue",
+   "pink"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 39.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 34.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 39.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-unisex-3",
+  "name": "White Graphic Tee",
+  "category": "top",
+  "fit": "unisex",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "streetwear"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 90.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 98.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-unisex-4",
+  "name": "Denim Oxford Shirt",
+  "category": "top",
+  "fit": "unisex",
+  "colors": [
+   "denim",
+   "gray"
+  ],
+  "styles": [
+   "sporty",
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 174.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 174.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 174.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "top-unisex-5",
+  "name": "Yellow Crewneck Sweater",
+  "category": "top",
+  "fit": "unisex",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "classic",
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 21.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 12.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-men-1",
+  "name": "Purple Jeans",
+  "category": "bottom",
+  "fit": "men",
+  "colors": [
+   "purple"
+  ],
+  "styles": [
+   "minimal",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 114.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 108.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 115.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-men-2",
+  "name": "Purple Joggers",
+  "category": "bottom",
+  "fit": "men",
+  "colors": [
+   "purple"
+  ],
+  "styles": [
+   "boho",
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 315.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-men-3",
+  "name": "Purple Shorts",
+  "category": "bottom",
+  "fit": "men",
+  "colors": [
+   "purple"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 12.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 13.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-men-4",
+  "name": "Red Skirt",
+  "category": "bottom",
+  "fit": "men",
+  "colors": [
+   "red"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 50.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-men-5",
+  "name": "Purple Jeans",
+  "category": "bottom",
+  "fit": "men",
+  "colors": [
+   "purple"
+  ],
+  "styles": [
+   "streetwear",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 288.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 288.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 288.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-women-1",
+  "name": "Red Trousers",
+  "category": "bottom",
+  "fit": "women",
+  "colors": [
+   "red"
+  ],
+  "styles": [
+   "classic",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 31.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 29.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-women-2",
+  "name": "Pink Wide-Leg Pants",
+  "category": "bottom",
+  "fit": "women",
+  "colors": [
+   "pink"
+  ],
+  "styles": [
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 118.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 110.99,
+    "shippingDays": null,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-women-3",
+  "name": "Black Chinos",
+  "category": "bottom",
+  "fit": "women",
+  "colors": [
+   "black"
+  ],
+  "styles": [
+   "preppy",
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 170.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 170.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-women-4",
+  "name": "Yellow Cargo Pants",
+  "category": "bottom",
+  "fit": "women",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 19.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 18.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-women-5",
+  "name": "Blue Trousers",
+  "category": "bottom",
+  "fit": "women",
+  "colors": [
+   "blue"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 92.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-unisex-1",
+  "name": "Green Joggers",
+  "category": "bottom",
+  "fit": "unisex",
+  "colors": [
+   "green",
+   "orange"
+  ],
+  "styles": [
+   "casual",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 204.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 204.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 204.99,
+    "shippingDays": null,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-unisex-2",
+  "name": "Brown Shorts",
+  "category": "bottom",
+  "fit": "unisex",
+  "colors": [
+   "brown"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 15.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 20.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 12.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-unisex-3",
+  "name": "White Skirt",
+  "category": "bottom",
+  "fit": "unisex",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "streetwear",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 52.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 52.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-unisex-4",
+  "name": "Pink Jeans",
+  "category": "bottom",
+  "fit": "unisex",
+  "colors": [
+   "pink",
+   "orange"
+  ],
+  "styles": [
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 160.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 160.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "bottom-unisex-5",
+  "name": "Pink Joggers",
+  "category": "bottom",
+  "fit": "unisex",
+  "colors": [
+   "pink"
+  ],
+  "styles": [
+   "boho",
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 32.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-men-1",
+  "name": "Brown Leather Jacket",
+  "category": "outerwear",
+  "fit": "men",
+  "colors": [
+   "brown"
+  ],
+  "styles": [
+   "edgy",
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 59.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-men-2",
+  "name": "Brown Bomber Jacket",
+  "category": "outerwear",
+  "fit": "men",
+  "colors": [
+   "brown"
+  ],
+  "styles": [
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 125.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 125.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 125.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-men-3",
+  "name": "Orange Trench Coat",
+  "category": "outerwear",
+  "fit": "men",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "streetwear",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 16.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 23.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-men-4",
+  "name": "Gray Fleece",
+  "category": "outerwear",
+  "fit": "men",
+  "colors": [
+   "gray",
+   "denim"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 41.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-men-5",
+  "name": "Orange Leather Jacket",
+  "category": "outerwear",
+  "fit": "men",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "sporty",
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 138.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-women-1",
+  "name": "Green Blazer",
+  "category": "outerwear",
+  "fit": "women",
+  "colors": [
+   "green"
+  ],
+  "styles": [
+   "edgy",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 14.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 13.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 14.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-women-2",
+  "name": "Brown Rain Shell",
+  "category": "outerwear",
+  "fit": "women",
+  "colors": [
+   "brown"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 56.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-women-3",
+  "name": "White Denim Jacket",
+  "category": "outerwear",
+  "fit": "women",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "minimal",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 183.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 183.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 183.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-women-4",
+  "name": "Pink Puffer",
+  "category": "outerwear",
+  "fit": "women",
+  "colors": [
+   "pink",
+   "gray"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 30.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 38.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-women-5",
+  "name": "Orange Blazer",
+  "category": "outerwear",
+  "fit": "women",
+  "colors": [
+   "orange",
+   "denim"
+  ],
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 55.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 51.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 48.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-unisex-1",
+  "name": "Navy Bomber Jacket",
+  "category": "outerwear",
+  "fit": "unisex",
+  "colors": [
+   "navy"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 261.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-unisex-2",
+  "name": "White Trench Coat",
+  "category": "outerwear",
+  "fit": "unisex",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "streetwear",
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 26.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 24.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-unisex-3",
+  "name": "Black Fleece",
+  "category": "outerwear",
+  "fit": "unisex",
+  "colors": [
+   "black",
+   "denim"
+  ],
+  "styles": [
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 89.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-unisex-4",
+  "name": "Yellow Leather Jacket",
+  "category": "outerwear",
+  "fit": "unisex",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "classic",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 316.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 316.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "outerwear-unisex-5",
+  "name": "Blue Bomber Jacket",
+  "category": "outerwear",
+  "fit": "unisex",
+  "colors": [
+   "blue",
+   "purple"
+  ],
+  "styles": [
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 31.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-men-1",
+  "name": "Orange Combat Boots",
+  "category": "shoes",
+  "fit": "men",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 47.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 50.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-men-2",
+  "name": "Green Sneakers",
+  "category": "shoes",
+  "fit": "men",
+  "colors": [
+   "green",
+   "orange"
+  ],
+  "styles": [
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 138.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-men-3",
+  "name": "Purple Loafers",
+  "category": "shoes",
+  "fit": "men",
+  "colors": [
+   "purple",
+   "navy"
+  ],
+  "styles": [
+   "sporty",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 20.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-men-4",
+  "name": "Pink Sandals",
+  "category": "shoes",
+  "fit": "men",
+  "colors": [
+   "pink",
+   "orange"
+  ],
+  "styles": [
+   "sporty",
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 48.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-men-5",
+  "name": "Black Combat Boots",
+  "category": "shoes",
+  "fit": "men",
+  "colors": [
+   "black"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 266.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 266.99,
+    "shippingDays": null,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-women-1",
+  "name": "Green Running Shoes",
+  "category": "shoes",
+  "fit": "women",
+  "colors": [
+   "green",
+   "beige"
+  ],
+  "styles": [
+   "casual",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 27.99,
+    "shippingDays": null,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 18.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-women-2",
+  "name": "Orange High-Tops",
+  "category": "shoes",
+  "fit": "women",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "classic",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 95.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 101.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 103.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-women-3",
+  "name": "Beige Slip-Ons",
+  "category": "shoes",
+  "fit": "women",
+  "colors": [
+   "beige",
+   "white"
+  ],
+  "styles": [
+   "preppy",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 282.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 282.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 282.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-women-4",
+  "name": "Denim Chelsea Boots",
+  "category": "shoes",
+  "fit": "women",
+  "colors": [
+   "denim"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 30.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 34.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-women-5",
+  "name": "Beige Running Shoes",
+  "category": "shoes",
+  "fit": "women",
+  "colors": [
+   "beige",
+   "orange"
+  ],
+  "styles": [
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 41.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 40.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-unisex-1",
+  "name": "Orange Sneakers",
+  "category": "shoes",
+  "fit": "unisex",
+  "colors": [
+   "orange"
+  ],
+  "styles": [
+   "preppy",
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 147.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 147.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 147.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-unisex-2",
+  "name": "Denim Loafers",
+  "category": "shoes",
+  "fit": "unisex",
+  "colors": [
+   "denim",
+   "green"
+  ],
+  "styles": [
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 31.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 39.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 35.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-unisex-3",
+  "name": "Brown Sandals",
+  "category": "shoes",
+  "fit": "unisex",
+  "colors": [
+   "brown"
+  ],
+  "styles": [
+   "preppy",
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 105.99,
+    "shippingDays": 3,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 104.99,
+    "shippingDays": 2,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-unisex-4",
+  "name": "Gray Combat Boots",
+  "category": "shoes",
+  "fit": "unisex",
+  "colors": [
+   "gray",
+   "white"
+  ],
+  "styles": [
+   "boho",
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 163.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "shoes-unisex-5",
+  "name": "Gray Sneakers",
+  "category": "shoes",
+  "fit": "unisex",
+  "colors": [
+   "gray"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 22.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store A",
+    "price": 21.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 25.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-men-1",
+  "name": "Denim Sunglasses",
+  "category": "accessory",
+  "fit": "men",
+  "colors": [
+   "denim"
+  ],
+  "styles": [
+   "streetwear"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 91.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 90.99,
+    "shippingDays": 7,
+    "inStockNearby": true,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 88.99,
+    "shippingDays": 7,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-men-2",
+  "name": "Denim Watch",
+  "category": "accessory",
+  "fit": "men",
+  "colors": [
+   "denim"
+  ],
+  "styles": [
+   "edgy",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 190.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 190.99,
+    "shippingDays": 2,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-men-3",
+  "name": "White Beanie",
+  "category": "accessory",
+  "fit": "men",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "edgy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 24.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 23.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-men-4",
+  "name": "Purple Belt",
+  "category": "accessory",
+  "fit": "men",
+  "colors": [
+   "purple",
+   "black"
+  ],
+  "styles": [
+   "classic",
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 47.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-men-5",
+  "name": "Pink Sunglasses",
+  "category": "accessory",
+  "fit": "men",
+  "colors": [
+   "pink",
+   "denim"
+  ],
+  "styles": [
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 185.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 185.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 185.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-women-1",
+  "name": "Beige Tote Bag",
+  "category": "accessory",
+  "fit": "women",
+  "colors": [
+   "beige",
+   "red"
+  ],
+  "styles": [
+   "preppy"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 12.99,
+    "shippingDays": 5,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 12.99,
+    "shippingDays": 7,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-women-2",
+  "name": "Black Scarf",
+  "category": "accessory",
+  "fit": "women",
+  "colors": [
+   "black"
+  ],
+  "styles": [
+   "minimal",
+   "boho"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 83.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-women-3",
+  "name": "Navy Crossbody Bag",
+  "category": "accessory",
+  "fit": "women",
+  "colors": [
+   "navy"
+  ],
+  "styles": [
+   "minimal",
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 229.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 229.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-women-4",
+  "name": "Yellow Cap",
+  "category": "accessory",
+  "fit": "women",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "classic",
+   "streetwear"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 34.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store D",
+    "price": 34.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 35.99,
+    "shippingDays": 3,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-women-5",
+  "name": "Pink Tote Bag",
+  "category": "accessory",
+  "fit": "women",
+  "colors": [
+   "pink"
+  ],
+  "styles": [
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 102.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-unisex-1",
+  "name": "Yellow Watch",
+  "category": "accessory",
+  "fit": "unisex",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "streetwear",
+   "casual"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store B",
+    "price": 227.99,
+    "shippingDays": 5,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-unisex-2",
+  "name": "Navy Beanie",
+  "category": "accessory",
+  "fit": "unisex",
+  "colors": [
+   "navy"
+  ],
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store D",
+    "price": 12.99,
+    "shippingDays": 3,
+    "inStockNearby": false,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-unisex-3",
+  "name": "White Belt",
+  "category": "accessory",
+  "fit": "unisex",
+  "colors": [
+   "white"
+  ],
+  "styles": [
+   "streetwear",
+   "sporty"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 94.99,
+    "shippingDays": null,
+    "inStockNearby": true,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-unisex-4",
+  "name": "Denim Sunglasses",
+  "category": "accessory",
+  "fit": "unisex",
+  "colors": [
+   "denim"
+  ],
+  "styles": [
+   "edgy",
+   "streetwear"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store C",
+    "price": 315.99,
+    "shippingDays": null,
+    "inStockNearby": null,
+    "url": null
+   },
+   {
+    "store": "Sample Store B",
+    "price": 315.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ },
+ {
+  "id": "accessory-unisex-5",
+  "name": "Yellow Watch",
+  "category": "accessory",
+  "fit": "unisex",
+  "colors": [
+   "yellow"
+  ],
+  "styles": [
+   "casual",
+   "minimal"
+  ],
+  "offers": [
+   {
+    "store": "Sample Store A",
+    "price": 22.99,
+    "shippingDays": 2,
+    "inStockNearby": false,
+    "url": null
+   },
+   {
+    "store": "Sample Store C",
+    "price": 28.99,
+    "shippingDays": 5,
+    "inStockNearby": null,
+    "url": null
+   }
+  ]
+ }
+]
