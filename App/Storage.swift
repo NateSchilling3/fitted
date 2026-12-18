@@ -40,13 +40,13 @@ final class Profile {
 @Model
 final class OwnedItem {
     var id = UUID()
-    var categoryRaw = Category.top.rawValue
+    var categoryRaw = FittedCore.Category.top.rawValue
     var colors: [String] = []
     var styles: [String] = []
     var createdAt = Date()
     @Attribute(.externalStorage) var imageData: Data?
 
-    init(category: Category, colors: [String], styles: [String], imageData: Data?) {
+    init(category: FittedCore.Category, colors: [String], styles: [String], imageData: Data?) {
         self.categoryRaw = category.rawValue
         self.colors = colors
         self.styles = styles
@@ -54,6 +54,6 @@ final class OwnedItem {
     }
 
     var closetItem: ClosetItem {
-        ClosetItem(id: id, category: Category(rawValue: categoryRaw) ?? .top, colors: colors, styles: styles)
+        ClosetItem(id: id, category: FittedCore.Category(rawValue: categoryRaw) ?? .top, colors: colors, styles: styles)
     }
 }
